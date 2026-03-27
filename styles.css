@@ -1,0 +1,57 @@
+
+/* Basic page styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center container */
+.container {
+    width: 350px;
+    margin: 80px auto;   /* center horizontally */
+    background-color: lightskyblue;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+}
+
+/* Each form group */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-family: 'Roboto' sans-serif;
+}
+
+/* Input fields and select */
+input[type="number"],
+select {
+    width: 100%;
+    padding: 6px;
+    box-sizing: border-box;
+}
+
+/* Submit button */
+input[type="submit"] {
+    width: 100%;
+    padding: 8px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* Button hover */
+input[type="submit"]:hover {
+    background-color: darkgreen;
+}
